@@ -3,9 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#050914">
-<meta name="description" content="Perrynova Digital builds modern websites, e-commerce stores and digital experiences for businesses worldwide.">
-<title>Perrynova Digital | Digital Experiences Built to Grow</title>
+<meta name="theme-color" content="#070b16">
+
+<meta name="description" content="PERRYNOVA DIGITAL builds professional websites, e-commerce stores, landing pages and digital experiences for businesses worldwide.">
+
+<title>PERRYNOVA DIGITAL | Web Design & Digital Development</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,44 +15,41 @@
 
 <style>
 :root {
-  --bg: #050914;
-  --card: #0b1425;
-  --blue: #087cff;
-  --cyan: #00c8ff;
-  --white: #f4f7ff;
-  --muted: #9baac1;
-  --border: rgba(110,160,255,.16);
+  --background: #070b16;
+  --surface: #0e1526;
+  --surface-light: #141e33;
+  --blue: #168cff;
+  --cyan: #00d5ff;
+  --white: #f5f8ff;
+  --muted: #a0acc1;
+  --border: rgba(255,255,255,.09);
 }
 
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-}
-
-html {
   scroll-behavior: smooth;
 }
 
 body {
-  background: var(--bg);
-  color: var(--white);
   font-family: 'Inter', sans-serif;
-  line-height: 1.6;
-  overflow-x: hidden;
+  background: var(--background);
+  color: var(--white);
+  line-height: 1.7;
 }
 
 a {
-  text-decoration: none;
   color: inherit;
+  text-decoration: none;
 }
 
 button {
-  font: inherit;
+  font-family: inherit;
 }
 
 .container {
-  width: min(1160px, 90%);
+  width: min(1120px, 90%);
   margin: auto;
 }
 
@@ -58,366 +57,309 @@ header {
   position: sticky;
   top: 0;
   z-index: 1000;
-  background: rgba(5,9,20,.92);
-  backdrop-filter: blur(18px);
+  background: rgba(7,11,22,.94);
+  backdrop-filter: blur(15px);
   border-bottom: 1px solid var(--border);
 }
 
-nav {
-  min-height: 82px;
+.navbar {
+  min-height: 75px;
   display: flex;
   align-items: center;
   justify-content: space-between;
 }
 
 .logo {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  font-size: 21px;
+  font-size: 19px;
   font-weight: 800;
   letter-spacing: 1px;
 }
 
-.logo-symbol {
-  width: 43px;
-  height: 43px;
-  display: grid;
-  place-items: center;
-  border-radius: 12px;
-  background: linear-gradient(135deg,var(--cyan),var(--blue));
-  color: white;
-  font-size: 27px;
-  font-weight: 800;
-  transform: skew(-8deg);
-}
-
-.logo span small {
-  display: block;
+.logo span {
   color: var(--cyan);
-  font-size: 11px;
-  letter-spacing: 5px;
 }
 
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 30px;
+  gap: 25px;
+}
+
+.nav-links a {
   font-size: 13px;
-  color: #c2ccdc;
+  color: var(--muted);
+  transition: .3s;
 }
 
 .nav-links a:hover {
   color: var(--cyan);
 }
 
-.btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 14px 23px;
-  border-radius: 9px;
-  background: linear-gradient(110deg,var(--blue),#174bff);
+.menu-btn {
+  display: none;
+  background: none;
+  border: 0;
   color: white;
-  font-weight: 700;
+  font-size: 27px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 13px 23px;
+  border-radius: 7px;
+  background: linear-gradient(110deg,var(--blue),var(--cyan));
+  color: #04101e;
+  font-weight: 800;
   font-size: 13px;
-  transition: .3s;
-  border: 1px solid transparent;
+  border: none;
   cursor: pointer;
+  transition: .3s;
 }
 
 .btn:hover {
   transform: translateY(-3px);
-  box-shadow: 0 10px 35px rgba(0,124,255,.3);
+  box-shadow: 0 8px 30px rgba(0,180,255,.2);
 }
 
 .btn-outline {
   background: transparent;
-  border-color: var(--border);
-}
-
-.menu-toggle {
-  display: none;
-  background: none;
-  border: none;
-  color: white;
-  font-size: 27px;
-  cursor: pointer;
+  border: 1px solid var(--cyan);
+  color: var(--cyan);
 }
 
 .hero {
-  padding: 105px 0 90px;
-  position: relative;
-  overflow: hidden;
-}
-
-.hero:before {
-  content: "";
-  position: absolute;
-  width: 550px;
-  height: 550px;
-  background: rgba(0,105,255,.14);
-  filter: blur(130px);
-  border-radius: 50%;
-  right: -180px;
-  top: -100px;
-}
-
-.hero-grid {
-  display: grid;
-  grid-template-columns: 1.1fr .9fr;
-  gap: 55px;
+  min-height: 640px;
+  display: flex;
   align-items: center;
-  position: relative;
+  background:
+    radial-gradient(circle at 80% 35%,rgba(0,140,255,.17),transparent 35%),
+    radial-gradient(circle at 10% 90%,rgba(0,213,255,.08),transparent 30%);
+}
+
+.hero-content {
+  max-width: 760px;
+  padding: 100px 0;
 }
 
 .eyebrow {
   color: var(--cyan);
-  font-size: 11px;
-  letter-spacing: 4px;
+  font-size: 12px;
   font-weight: 800;
+  letter-spacing: 3px;
   margin-bottom: 22px;
 }
 
-h1 {
-  font-size: clamp(42px,6vw,70px);
+.hero h1 {
+  font-size: clamp(42px,7vw,76px);
   line-height: 1.08;
   letter-spacing: -3px;
   margin-bottom: 25px;
 }
 
 .gradient-text {
-  background: linear-gradient(100deg,#00c8ff,#087cff,#8a5cff);
+  background: linear-gradient(100deg,#168cff,#00d5ff);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
 
-.hero-text {
+.hero p {
   color: var(--muted);
   font-size: 16px;
-  max-width: 560px;
+  max-width: 590px;
   margin-bottom: 32px;
 }
 
 .hero-actions {
   display: flex;
-  flex-wrap: wrap;
   gap: 13px;
-}
-
-.hero-visual {
-  min-height: 370px;
-  border: 1px solid var(--border);
-  border-radius: 25px;
-  padding: 28px;
-  background:
-    radial-gradient(circle at 70% 20%,rgba(0,124,255,.25),transparent 45%),
-    linear-gradient(145deg,#101d35,#07101e);
-  box-shadow: 0 30px 90px rgba(0,0,0,.3);
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.visual-content {
-  width: 100%;
-  padding: 25px;
-  border: 1px solid rgba(0,200,255,.22);
-  background: rgba(3,10,25,.8);
-  border-radius: 17px;
-}
-
-.visual-top {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  color: var(--cyan);
-  font-size: 12px;
-  margin-bottom: 35px;
-}
-
-.visual-content h2 {
-  font-size: 31px;
-  line-height: 1.2;
-  margin-bottom: 13px;
-}
-
-.visual-content p {
-  color: var(--muted);
-  font-size: 13px;
-}
-
-.visual-line {
-  height: 7px;
-  background: linear-gradient(90deg,var(--blue),var(--cyan));
-  border-radius: 20px;
-  margin-top: 25px;
-}
-
-.visual-line:nth-of-type(2) {
-  width: 75%;
-  opacity: .5;
+  flex-wrap: wrap;
 }
 
 section {
-  padding: 85px 0;
+  padding: 95px 0;
 }
 
 .section-heading {
-  max-width: 650px;
-  margin-bottom: 45px;
+  text-align: center;
+  margin-bottom: 48px;
 }
 
 .section-heading h2 {
-  font-size: clamp(30px,4vw,43px);
-  line-height: 1.2;
-  margin-bottom: 15px;
-  letter-spacing: -1px;
+  font-size: clamp(29px,4vw,43px);
+  margin-bottom: 12px;
 }
 
 .section-heading p {
   color: var(--muted);
+  max-width: 600px;
+  margin: auto;
   font-size: 14px;
 }
 
-.services-grid {
+.services-grid,
+.portfolio-grid,
+.pricing-grid {
   display: grid;
   grid-template-columns: repeat(3,1fr);
-  gap: 18px;
+  gap: 20px;
 }
 
-.service-card {
-  background: linear-gradient(145deg,#0d192c,#080f1d);
+.card {
+  background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 16px;
-  padding: 27px;
+  border-radius: 13px;
+  padding: 28px;
   transition: .3s;
 }
 
-.service-card:hover,
-.project-card:hover {
-  transform: translateY(-7px);
-  border-color: var(--blue);
+.card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(0,213,255,.5);
 }
 
-.service-icon {
+.card-icon {
   width: 48px;
   height: 48px;
   display: grid;
   place-items: center;
-  background: rgba(0,124,255,.12);
-  color: var(--cyan);
   border-radius: 12px;
+  background: rgba(0,180,255,.12);
+  color: var(--cyan);
   font-size: 22px;
   margin-bottom: 22px;
 }
 
-.service-card h3 {
-  font-size: 17px;
-  margin-bottom: 10px;
+.card h3 {
+  font-size: 18px;
+  margin-bottom: 12px;
 }
 
-.service-card p {
+.card p {
   color: var(--muted);
   font-size: 13px;
 }
 
 .about {
-  background: linear-gradient(100deg,#091326,#060b16);
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
+  background: #0a1020;
 }
 
-.about-grid {
+.about-content {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 60px;
   align-items: center;
 }
 
-.about-box {
-  border: 1px solid var(--border);
-  padding: 35px;
-  border-radius: 18px;
-  background: #0a1425;
+.about-content h2 {
+  font-size: clamp(30px,4vw,44px);
+  line-height: 1.2;
+  margin-bottom: 20px;
 }
 
-.about-box h3 {
-  font-size: 25px;
+.about-content p {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 17px;
+}
+
+.about-panel {
+  background: linear-gradient(145deg,#111f38,#091222);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  padding: 40px;
+}
+
+.about-panel h3 {
+  color: var(--cyan);
+  font-size: 20px;
   margin-bottom: 15px;
 }
 
-.about-box p {
-  color: var(--muted);
-  font-size: 14px;
+.about-panel p {
+  margin-bottom: 0;
 }
 
-.about-list {
-  margin-top: 22px;
-  display: grid;
-  gap: 13px;
-  color: #d5e0f2;
-  font-size: 13px;
-}
-
-.about-list span:before {
-  content: "✓";
-  color: var(--cyan);
-  margin-right: 12px;
-}
-
-.projects-grid {
-  display: grid;
-  grid-template-columns: repeat(2,1fr);
-  gap: 22px;
-}
-
-.project-card {
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 17px;
+.portfolio-card {
   overflow: hidden;
-  transition: .3s;
+  padding: 0;
 }
 
-.project-preview {
-  min-height: 180px;
-  display: grid;
-  place-items: center;
-  background:
-    radial-gradient(circle at center,rgba(0,124,255,.3),transparent 60%),
-    #0c1830;
-  font-size: 30px;
+.portfolio-image {
+  height: 210px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg,#101d35,#142b4d);
+  font-size: 34px;
   font-weight: 800;
   letter-spacing: 3px;
+  color: var(--cyan);
 }
 
-.project-info {
+.portfolio-info {
   padding: 24px;
 }
 
-.project-info small {
+.demo-label {
+  display: inline-block;
   color: var(--cyan);
   font-size: 10px;
+  font-weight: 800;
   letter-spacing: 2px;
+  margin-bottom: 12px;
 }
 
-.project-info h3 {
-  margin: 8px 0;
+.portfolio-info h3 {
+  margin-bottom: 9px;
 }
 
-.project-info p {
-  color: var(--muted);
-  font-size: 13px;
-  margin-bottom: 16px;
+.portfolio-info p {
+  margin-bottom: 20px;
 }
 
-.project-link {
+.portfolio-link {
   color: var(--cyan);
   font-size: 13px;
   font-weight: 700;
+}
+
+.pricing-card {
+  position: relative;
+}
+
+.pricing-card.featured {
+  border-color: var(--cyan);
+  background: linear-gradient(145deg,#10203a,#0d172a);
+}
+
+.price {
+  font-size: 32px;
+  font-weight: 800;
+  margin: 15px 0;
+}
+
+.price small {
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.pricing-card ul {
+  list-style: none;
+  margin: 23px 0;
+}
+
+.pricing-card li {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+
+.pricing-card li::before {
+  content: "✓";
+  color: var(--cyan);
+  margin-right: 10px;
 }
 
 .process-grid {
@@ -426,115 +368,110 @@ section {
   gap: 17px;
 }
 
-.process-card {
-  padding: 24px;
+.process-step {
+  padding: 25px;
+  background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 14px;
-  background: #0a1323;
+  border-radius: 12px;
 }
 
-.process-card strong {
-  font-size: 27px;
+.step-number {
   color: var(--cyan);
+  font-size: 26px;
+  font-weight: 800;
+  margin-bottom: 12px;
 }
 
-.process-card h3 {
-  font-size: 15px;
-  margin: 12px 0 8px;
+.process-step h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
 }
 
-.process-card p {
-  color: var(--muted);
+.process-step p {
   font-size: 12px;
-}
-
-.cta {
-  text-align: center;
-  background:
-    radial-gradient(circle at center,rgba(0,100,255,.18),transparent 65%);
-  border-top: 1px solid var(--border);
-}
-
-.cta h2 {
-  font-size: clamp(32px,5vw,50px);
-  margin-bottom: 17px;
-}
-
-.cta p {
   color: var(--muted);
-  margin: 0 auto 27px;
-  max-width: 570px;
+}
+
+.contact {
+  background:
+    radial-gradient(circle at 50% 0%,rgba(0,140,255,.14),transparent 50%),
+    #090f1e;
+}
+
+.contact-box {
+  max-width: 750px;
+  margin: auto;
+  text-align: center;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 50px 30px;
+}
+
+.contact-box h2 {
+  font-size: clamp(30px,5vw,44px);
+  margin-bottom: 15px;
+}
+
+.contact-box p {
+  color: var(--muted);
   font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.contact-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 13px;
+}
+
+.email-link {
+  display: inline-block;
+  color: var(--cyan);
+  margin-top: 23px;
+  font-size: 14px;
+  overflow-wrap: anywhere;
 }
 
 footer {
-  border-top: 1px solid var(--border);
   padding: 35px 0;
-  background: #030711;
+  border-top: 1px solid var(--border);
+  text-align: center;
 }
 
-.footer-content {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  flex-wrap: wrap;
-}
-
-.footer-content p {
+footer p {
   color: var(--muted);
   font-size: 12px;
 }
 
-.footer-links {
-  display: flex;
-  gap: 20px;
-  font-size: 12px;
-  color: var(--muted);
+footer strong {
+  color: var(--cyan);
 }
 
-.whatsapp {
+.whatsapp-float {
   position: fixed;
-  right: 22px;
-  bottom: 22px;
+  right: 20px;
+  bottom: 20px;
   z-index: 100;
-  background: #20c76a;
-  color: white;
-  width: 55px;
-  height: 55px;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  font-size: 25px;
-  box-shadow: 0 8px 25px rgba(0,0,0,.4);
+  background: #25d366;
+  color: #062414;
+  border-radius: 50px;
+  padding: 14px 19px;
+  font-size: 13px;
+  font-weight: 800;
+  box-shadow: 0 5px 25px rgba(0,0,0,.35);
 }
 
 @media(max-width:850px) {
-  .hero-grid,
-  .about-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .hero {
-    padding-top: 75px;
-  }
-
-  .services-grid {
-    grid-template-columns: repeat(2,1fr);
-  }
-
-  .process-grid {
-    grid-template-columns: repeat(2,1fr);
-  }
-
   .nav-links {
     display: none;
     position: absolute;
-    top: 82px;
+    top: 75px;
     left: 0;
     width: 100%;
-    background: #071020;
-    padding: 25px;
+    padding: 25px 5%;
+    background: #0b1222;
     flex-direction: column;
     align-items: flex-start;
     border-bottom: 1px solid var(--border);
@@ -544,41 +481,56 @@ footer {
     display: flex;
   }
 
-  .menu-toggle {
+  .menu-btn {
     display: block;
   }
 
-  .nav-cta {
-    display: none;
+  .services-grid,
+  .portfolio-grid,
+  .pricing-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .process-grid {
+    grid-template-columns: repeat(2,1fr);
   }
 }
 
 @media(max-width:550px) {
-  .services-grid,
-  .projects-grid {
-    grid-template-columns: 1fr;
+  section {
+    padding: 70px 0;
   }
 
-  .process-grid {
-    grid-template-columns: 1fr 1fr;
+  .hero {
+    min-height: auto;
   }
 
-  h1 {
+  .hero-content {
+    padding: 90px 0;
+  }
+
+  .hero h1 {
     letter-spacing: -2px;
   }
 
-  .hero-visual {
-    min-height: 300px;
-    padding: 16px;
+  .services-grid,
+  .portfolio-grid,
+  .pricing-grid,
+  .process-grid {
+    grid-template-columns: 1fr;
   }
 
-  section {
-    padding: 65px 0;
+  .card {
+    padding: 23px;
   }
 
-  .footer-content {
-    flex-direction: column;
-    align-items: flex-start;
+  .contact-box {
+    padding: 38px 20px;
   }
 }
 </style>
@@ -587,283 +539,510 @@ footer {
 <body>
 
 <header>
-  <nav class="container">
+  <div class="container navbar">
+
     <a href="#home" class="logo">
-      <div class="logo-symbol">P</div>
-      <span>PERRYNOVA<small>DIGITAL</small></span>
+      PERRY<span>NOVA</span>
     </a>
 
-    <div class="nav-links" id="navLinks">
+    <button class="menu-btn" id="menuBtn" aria-label="Open navigation">
+      ☰
+    </button>
+
+    <nav class="nav-links" id="navLinks">
       <a href="#home">Home</a>
-      <a href="#services">Services</a>
       <a href="#about">About</a>
+      <a href="#services">Services</a>
       <a href="#portfolio">Portfolio</a>
+      <a href="#pricing">Pricing</a>
       <a href="#contact">Contact</a>
-    </div>
+    </nav>
 
-    <a class="btn nav-cta" href="#contact">Get a Quote →</a>
-
-    <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
-  </nav>
+  </div>
 </header>
 
 <main>
 
-<section class="hero" id="home">
-  <div class="container hero-grid">
+<!-- HERO -->
 
-    <div>
-      <div class="eyebrow">WEB DESIGN & DIGITAL DEVELOPMENT</div>
+<section class="hero" id="home">
+  <div class="container">
+
+    <div class="hero-content">
+
+      <div class="eyebrow">
+        WEB DESIGN & DIGITAL DEVELOPMENT
+      </div>
 
       <h1>
-        We Build Digital Experiences That
-        <span class="gradient-text">Move Businesses Forward.</span>
+        We Build Digital Experiences
+        <span class="gradient-text">That Move Businesses Forward.</span>
       </h1>
 
-      <p class="hero-text">
-        From professional business websites to powerful e-commerce
-        experiences, we help businesses establish their presence,
-        connect with customers and grow online.
+      <p>
+        We help businesses establish a powerful online presence
+        through modern website design, e-commerce solutions,
+        landing pages and digital development.
       </p>
 
       <div class="hero-actions">
-        <a href="#contact" class="btn">Start Your Project →</a>
-        <a href="#portfolio" class="btn btn-outline">Explore Our Work</a>
+
+        <a href="#contact" class="btn">
+          Start Your Project →
+        </a>
+
+        <a href="#portfolio" class="btn btn-outline">
+          Explore Our Work
+        </a>
+
       </div>
-    </div>
 
-    <div class="hero-visual">
-      <div class="visual-content">
-        <div class="visual-top">
-          <strong>PERRYNOVA DIGITAL</strong>
-          <span>● ONLINE</span>
-        </div>
-
-        <h2>Ideas Into<br><span class="gradient-text">Digital Reality.</span></h2>
-
-        <p>Design. Develop. Grow.</p>
-
-        <div class="visual-line"></div>
-        <div class="visual-line"></div>
-      </div>
     </div>
 
   </div>
 </section>
+
+<!-- SERVICES -->
 
 <section id="services">
   <div class="container">
 
     <div class="section-heading">
       <div class="eyebrow">WHAT WE DO</div>
-      <h2>Digital Solutions Designed Around Your Business.</h2>
-      <p>We create modern digital experiences that help businesses
-      communicate better and serve their customers online.</p>
+      <h2>Digital Solutions For Your Business</h2>
+      <p>
+        Practical digital solutions designed to help businesses
+        build credibility, reach customers and grow online.
+      </p>
     </div>
 
     <div class="services-grid">
 
-      <div class="service-card">
-        <div class="service-icon">⌘</div>
-        <h3>Website Development</h3>
-        <p>Professional, responsive websites designed to present your business online.</p>
+      <div class="card">
+        <div class="card-icon">🌐</div>
+        <h3>Business Website Development</h3>
+        <p>
+          Professional websites that introduce your business,
+          showcase your services and make it easier for customers
+          to contact you.
+        </p>
       </div>
 
-      <div class="service-card">
-        <div class="service-icon">▣</div>
-        <h3>E-Commerce Solutions</h3>
-        <p>Online storefronts that help businesses showcase products and receive orders.</p>
+      <div class="card">
+        <div class="card-icon">🛒</div>
+        <h3>E-Commerce Development</h3>
+        <p>
+          Online storefronts designed to present products,
+          organise collections and help customers place orders.
+        </p>
       </div>
 
-      <div class="service-card">
-        <div class="service-icon">✦</div>
-        <h3>UI & Web Design</h3>
-        <p>Modern interfaces and thoughtful visual experiences for your brand.</p>
+      <div class="card">
+        <div class="card-icon">⚡</div>
+        <h3>Landing Page Design</h3>
+        <p>
+          Focused landing pages for businesses, products,
+          promotions and marketing campaigns.
+        </p>
       </div>
 
-      <div class="service-card">
-        <div class="service-icon">↗</div>
+      <div class="card">
+        <div class="card-icon">✦</div>
         <h3>Website Redesign</h3>
-        <p>Give your existing website a more modern and professional experience.</p>
+        <p>
+          Improve the appearance, layout, responsiveness
+          and usability of your existing website.
+        </p>
       </div>
 
-      <div class="service-card">
-        <div class="service-icon">▤</div>
-        <h3>Landing Pages</h3>
-        <p>Focused pages designed to communicate your offer and encourage enquiries.</p>
+      <div class="card">
+        <div class="card-icon">🍽️</div>
+        <h3>Restaurant Websites</h3>
+        <p>
+          Digital menus, restaurant information,
+          reservation enquiries and customer contact features.
+        </p>
       </div>
 
-      <div class="service-card">
-        <div class="service-icon">◎</div>
+      <div class="card">
+        <div class="card-icon">🔗</div>
         <h3>Business Integrations</h3>
-        <p>WhatsApp enquiries, contact forms and booking experiences for businesses.</p>
+        <p>
+          Connect your website with WhatsApp, email,
+          enquiry forms and other useful business tools.
+        </p>
       </div>
 
     </div>
   </div>
 </section>
+
+<!-- ABOUT -->
 
 <section class="about" id="about">
-  <div class="container about-grid">
+  <div class="container">
 
-    <div class="section-heading">
-      <div class="eyebrow">ABOUT PERRYNOVA</div>
-      <h2>We Believe Every Business Deserves a Powerful Digital Presence.</h2>
+    <div class="about-content">
 
-      <p>
-        Perrynova Digital is a web design and digital development
-        brand focused on helping businesses transform their ideas
-        into professional online experiences.
-      </p>
-    </div>
+      <div>
+        <div class="eyebrow">ABOUT PERRYNOVA</div>
 
-    <div class="about-box">
-      <h3>Built With Purpose.</h3>
-      <p>
-        Our approach combines thoughtful design, practical functionality
-        and responsive development to create websites that work across
-        modern devices.
-      </p>
+        <h2>
+          Your Vision.
+          <span class="gradient-text">Our Code.</span>
+        </h2>
 
-      <div class="about-list">
-        <span>Mobile-friendly experiences</span>
-        <span>Modern and clean interfaces</span>
-        <span>Business-focused solutions</span>
-        <span>Clear communication</span>
-        <span>Worldwide project enquiries</span>
+        <p>
+          PERRYNOVA DIGITAL is a web design and digital
+          development brand focused on creating modern,
+          accessible and professional online experiences.
+        </p>
+
+        <p>
+          We work with businesses and entrepreneurs to turn
+          their ideas into functional digital experiences
+          that communicate their value.
+        </p>
+
+        <p>
+          From a simple business website to a complete
+          e-commerce storefront, our goal is to make
+          your digital presence work harder for your business.
+        </p>
+
+        <a href="#contact" class="btn">
+          Work With Us →
+        </a>
       </div>
-    </div>
 
+      <div class="about-panel">
+        <h3>Our Mission</h3>
+        <p>
+          To make professional digital experiences more
+          accessible to businesses through thoughtful design,
+          reliable development and customer-focused solutions.
+        </p>
+      </div>
+
+    </div>
   </div>
 </section>
+
+<!-- PORTFOLIO -->
 
 <section id="portfolio">
   <div class="container">
 
     <div class="section-heading">
-      <div class="eyebrow">SELECTED WORK</div>
-      <h2>Explore What We Can Build.</h2>
-      <p>Explore our demonstration projects and examples of our web development capabilities.</p>
+      <div class="eyebrow">SELECTED PROJECTS</div>
+      <h2>Explore Our Work</h2>
+      <p>
+        Explore our demonstration projects and see examples
+        of our design and development approach.
+      </p>
     </div>
 
-    <div class="projects-grid">
+    <div class="portfolio-grid">
 
-      <article class="project-card">
-        <div class="project-preview">NOIRÉ</div>
-        <div class="project-info">
-          <small>FASHION E-COMMERCE · DEMO</small>
+      <div class="card portfolio-card">
+
+        <div class="portfolio-image">
+          NOIRÉ
+        </div>
+
+        <div class="portfolio-info">
+          <span class="demo-label">DEMO PROJECT</span>
           <h3>NOIRÉ LUXURY</h3>
-          <p>A premium fashion storefront concept featuring product collections, a shopping cart and WhatsApp ordering.</p>
-          <a class="project-link" href="https://morganwealse133-coder.github.io/-noire-luxury./" target="_blank" rel="noopener">View Project →</a>
-        </div>
-      </article>
+          <p>
+            A premium fashion e-commerce demonstration
+            featuring product collections and WhatsApp ordering.
+          </p>
 
-      <article class="project-card">
-        <div class="project-preview">SAVORA</div>
-        <div class="project-info">
-          <small>RESTAURANT WEBSITE · DEMO</small>
-          <h3>SAVORA RESTAURANT</h3>
-          <p>A restaurant website concept with menu categories, gallery and WhatsApp reservation enquiries.</p>
-          <a class="project-link" href="https://morganwealse133-coder.github.io/-savora-restaurant/" target="_blank" rel="noopener">View Project →</a>
+          <a
+            class="portfolio-link"
+            href="https://morganwealse133-coder.github.io/-noire-luxury./"
+            target="_blank"
+            rel="noopener"
+          >
+            View Project →
+          </a>
         </div>
-      </article>
+
+      </div>
+
+      <div class="card portfolio-card">
+
+        <div class="portfolio-image">
+          SAVORA
+        </div>
+
+        <div class="portfolio-info">
+          <span class="demo-label">DEMO PROJECT</span>
+          <h3>SAVORA RESTAURANT</h3>
+          <p>
+            A restaurant website demonstration with
+            menu presentation and WhatsApp reservation enquiries.
+          </p>
+
+          <a
+            class="portfolio-link"
+            href="https://morganwealse133-coder.github.io/-savora-restaurant/"
+            target="_blank"
+            rel="noopener"
+          >
+            View Project →
+          </a>
+        </div>
+
+      </div>
+
+      <div class="card portfolio-card">
+
+        <div class="portfolio-image">
+          PERRYNOVA
+        </div>
+
+        <div class="portfolio-info">
+          <span class="demo-label">BUSINESS WEBSITE</span>
+          <h3>PERRYNOVA DIGITAL</h3>
+          <p>
+            Our own digital home, designed to introduce
+            our services and connect with potential clients.
+          </p>
+
+          <a href="#home" class="portfolio-link">
+            Explore Website →
+          </a>
+        </div>
+
+      </div>
 
     </div>
   </div>
 </section>
 
-<section>
+<!-- PRICING -->
+
+<section id="pricing">
+  <div class="container">
+
+    <div class="section-heading">
+      <div class="eyebrow">START YOUR PROJECT</div>
+      <h2>Our Starting Prices</h2>
+      <p>
+        Every project is different. Final pricing depends
+        on the features, scope and requirements.
+      </p>
+    </div>
+
+    <div class="pricing-grid">
+
+      <div class="card pricing-card">
+        <h3>Landing Page</h3>
+        <div class="price">$150 <small>starting from</small></div>
+
+        <ul>
+          <li>Custom page design</li>
+          <li>Mobile-responsive layout</li>
+          <li>Contact call-to-action</li>
+          <li>Basic content structure</li>
+        </ul>
+
+        <a href="#contact" class="btn btn-outline">
+          Get a Quote
+        </a>
+      </div>
+
+      <div class="card pricing-card featured">
+        <h3>Business Website</h3>
+        <div class="price">$250 <small>starting from</small></div>
+
+        <ul>
+          <li>Professional website design</li>
+          <li>Mobile-responsive layout</li>
+          <li>Services and about sections</li>
+          <li>WhatsApp and email contact</li>
+        </ul>
+
+        <a href="#contact" class="btn">
+          Get a Quote
+        </a>
+      </div>
+
+      <div class="card pricing-card">
+        <h3>E-Commerce Website</h3>
+        <div class="price">$400 <small>starting from</small></div>
+
+        <ul>
+          <li>Online storefront</li>
+          <li>Product presentation</li>
+          <li>Shopping experience</li>
+          <li>Ordering integration</li>
+        </ul>
+
+        <a href="#contact" class="btn btn-outline">
+          Get a Quote
+        </a>
+      </div>
+
+    </div>
+
+    <p style="text-align:center;color:#a0acc1;font-size:12px;margin-top:25px;">
+      Website redesign projects start from $200.
+      Restaurant websites start from $200.
+      Final quotes are confirmed after discussing the project.
+    </p>
+
+  </div>
+</section>
+
+<!-- PROCESS -->
+
+<section id="process">
   <div class="container">
 
     <div class="section-heading">
       <div class="eyebrow">HOW WE WORK</div>
-      <h2>A Clear Process From Idea to Launch.</h2>
+      <h2>From Idea To Website</h2>
+      <p>
+        A clear process helps us understand your needs
+        and deliver a website that fits your business.
+      </p>
     </div>
 
     <div class="process-grid">
 
-      <div class="process-card">
-        <strong>01</strong>
+      <div class="process-step">
+        <div class="step-number">01</div>
         <h3>Discovery</h3>
-        <p>We understand your business, goals and project requirements.</p>
+        <p>
+          We discuss your business, goals and website requirements.
+        </p>
       </div>
 
-      <div class="process-card">
-        <strong>02</strong>
-        <h3>Design</h3>
-        <p>We develop the visual direction and structure for your website.</p>
+      <div class="process-step">
+        <div class="step-number">02</div>
+        <h3>Planning & Design</h3>
+        <p>
+          We organise the content and create a design direction.
+        </p>
       </div>
 
-      <div class="process-card">
-        <strong>03</strong>
+      <div class="process-step">
+        <div class="step-number">03</div>
         <h3>Development</h3>
-        <p>We build and test your website across different screen sizes.</p>
+        <p>
+          We build the website and review its functionality.
+        </p>
       </div>
 
-      <div class="process-card">
-        <strong>04</strong>
-        <h3>Launch</h3>
-        <p>We prepare your approved website for publication.</p>
+      <div class="process-step">
+        <div class="step-number">04</div>
+        <h3>Delivery</h3>
+        <p>
+          We present the completed project and agreed handover details.
+        </p>
       </div>
 
     </div>
   </div>
 </section>
 
-<section class="cta" id="contact">
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
   <div class="container">
 
-    <div class="eyebrow">LET'S BUILD SOMETHING GREAT</div>
+    <div class="contact-box">
 
-    <h2>Your Next Digital Project<br><span class="gradient-text">Starts Here.</span></h2>
+      <div class="eyebrow">LET'S WORK TOGETHER</div>
 
-    <p>
-      Have an idea, need a website or want to improve your existing
-      online presence? Tell us about your project.
-    </p>
+      <h2>
+        Have A Project In Mind?
+      </h2>
 
-    <a class="btn" href="https://wa.me/2348035217644?text=Hello%20Perrynova%20Digital!%20I%20would%20like%20to%20discuss%20a%20website%20project." target="_blank" rel="noopener">
-      Discuss Your Project on WhatsApp →
-    </a>
+      <p>
+        Tell us about your business and what you want to build.
+        Let's discuss how we can help.
+      </p>
+
+      <div class="contact-actions">
+
+        <a
+          class="btn"
+          href="https://wa.me/2348035217644?text=Hello%20PERRYNOVA%20DIGITAL%2C%20I%20would%20like%20to%20discuss%20a%20website%20project."
+          target="_blank"
+          rel="noopener"
+        >
+          Chat On WhatsApp
+        </a>
+
+        <a
+          class="btn btn-outline"
+          href="mailto:perrynovadigital@gmail.com?subject=Website%20Project%20Enquiry"
+        >
+          Send An Email
+        </a>
+
+      </div>
+
+      <a
+        class="email-link"
+        href="mailto:perrynovadigital@gmail.com"
+      >
+        perrynovadigital@gmail.com
+      </a>
+
+    </div>
 
   </div>
 </section>
 
 </main>
 
+<!-- FOOTER -->
+
 <footer>
-  <div class="container footer-content">
+  <div class="container">
 
-    <a href="#home" class="logo">
-      <div class="logo-symbol">P</div>
-      <span>PERRYNOVA<small>DIGITAL</small></span>
-    </a>
+    <p>
+      © <span id="year"></span>
+      <strong>PERRYNOVA DIGITAL.</strong>
+      All rights reserved.
+    </p>
 
-    <p>© <span id="year"></span> Perrynova Digital. All rights reserved.</p>
-
-    <div class="footer-links">
-      <a href="#services">Services</a>
-      <a href="#portfolio">Portfolio</a>
-      <a href="#contact">Contact</a>
-    </div>
+    <p style="margin-top:8px;">
+      We Build Digital Experiences That Move Businesses Forward.
+    </p>
 
   </div>
 </footer>
 
-<a class="whatsapp" href="https://wa.me/2348035217644" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">✆</a>
+<a
+  class="whatsapp-float"
+  href="https://wa.me/2348035217644"
+  target="_blank"
+  rel="noopener"
+>
+  WhatsApp Us
+</a>
 
 <script>
-function toggleMenu() {
-  document.getElementById("navLinks").classList.toggle("active");
-}
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
 
-document.querySelectorAll(".nav-links a").forEach(link => {
-  link.addEventListener("click", () => {
-    document.getElementById("navLinks").classList.remove("active");
+menuBtn.addEventListener("click", function() {
+  navLinks.classList.toggle("active");
+});
+
+document.querySelectorAll(".nav-links a").forEach(function(link) {
+  link.addEventListener("click", function() {
+    navLinks.classList.remove("active");
   });
 });
 
-document.getElementById("year").textContent = new Date().getFullYear();
+document.getElementById("year").textContent =
+  new Date().getFullYear();
 </script>
 
 </body>
